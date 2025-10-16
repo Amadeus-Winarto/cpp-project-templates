@@ -1,0 +1,7 @@
+---
+Checks: "-*,
+        modernize-*,
+        clang-diagnostic-*,
+        clang-analyzer-*,
+        cppcoreguidelines-*"
+
